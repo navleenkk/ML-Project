@@ -1,10 +1,10 @@
-from sklearn.metrics import accuracy_score, classification_report
+from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
 def evaluate_models(models, X_test, y_test):
 
-    print("\nEvaluating models...\n")
+    print("Evaluating models...")
 
-    results = {}
+    result = {}
 
     for name, model in models.items():
 
@@ -12,11 +12,12 @@ def evaluate_models(models, X_test, y_test):
 
         accuracy = accuracy_score(y_test, predictions)
 
-        print(name)
+        print(f"Model: {name}")
         print("Accuracy:", accuracy)
         print(classification_report(y_test, predictions))
+        print("Confusion Matric: \n", confusion_matrix(y_test, predictions))
         print("----------------------------")
 
-        results[name] = (predictions, accuracy)
+        result[name] = (predictions, accuracy)
 
-    return results
+    return result
