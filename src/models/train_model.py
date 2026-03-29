@@ -11,13 +11,13 @@ def train_models(X_train, y_train):
     models = {}
     
     rf_grid = GridSearchCV(
-        RandomForestClassifier(random_state=42, class_weight="balanced"),
+        RandomForestClassifier(random_state=42, class_weight="balanced"), #accounts for imbalanced dataset 
         param_grid={
             "n_estimators": [50, 100, 200],
             "max_depth":    [5, 10, None],
         },
-        cv=3,
-        scoring="f1_weighted",
+        cv=3,                       #finds best hyperparameters using 3 fold cv 
+        scoring="f1_weighted",      #scoring on weighted f1 accounting for class imbalance
         n_jobs=-1,
         verbose=1,
     )
