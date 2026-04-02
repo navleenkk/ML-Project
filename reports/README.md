@@ -70,4 +70,4 @@ Please submit the recorded video and to keep YouTube Video Presentation (non-pub
 - Click the down arrow under "Visibility" and choose `Unlisted`.
 - Save and share the link below.
 
-To watch the video presentation, click the following YouTube link: [Link](<[text](https://youtu.be/lzGnMXM4PZ8)>)
+To watch the video presentation, click the following YouTube link: [Link](https://youtu.be/4SrlX5bViyw)
